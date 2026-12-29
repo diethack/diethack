@@ -1,22 +1,19 @@
 # diethack
 
 Diet problem solver with dietary reference intakes in mind.
-For more information please see the [homepage](http://www.diethack.org).
+See the [published reports](https://github.com/diethack/diethack.github.io)
+for an example.
 
 ## Installation
 
-There's a [package](https://aur.archlinux.org/packages/python2-diethack)
-for Arch Linux.
+The [Arch Linux build recipe](pkg/archlinux) targets Python 2.
 Feel free to use it as a reference when building for your target platform.
 
-You also might find useful a Dockerized
-[reproducible build environment](https://github.com/diethack/www)
-for the project [homepage](http://www.diethack.org).
+The [homepage build](https://github.com/diethack/www) uses Docker.
 
 ## Running the Examples
 
-The following command will generate example diet reports
-as seen on the [homepage](http://www.diethack.org):
+Run the following command to generate the example diet reports.
 ```
 python2 /usr/share/python2-diethack/examples/olegusdiet/runme.py
 ```
