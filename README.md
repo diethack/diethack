@@ -6,8 +6,10 @@ for an example.
 
 ## Installation
 
-The [Arch Linux build recipe](pkg/archlinux) targets Python 2.
+The [Arch Linux build recipe][arch] targets Python 2.
 Feel free to use it as a reference when building for your target platform.
+
+[arch]: https://github.com/diethack/diethack/tree/master/pkg/archlinux
 
 The [homepage build](https://github.com/diethack/www) uses Docker.
 
